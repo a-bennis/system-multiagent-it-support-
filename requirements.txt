@@ -1,0 +1,5 @@
+agno
+chromadb
+faiss-cpu
+streamlit
+python-dotenv
